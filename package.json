@@ -1,0 +1,22 @@
+{
+  "name": "cane360-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "CANE360 - Integrated Sugarcane Management & Factory Operations Prototype for PSSK / MRN Pandavapura",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^3.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.0",
+    "vite": "^6.3.5"
+  }
+}

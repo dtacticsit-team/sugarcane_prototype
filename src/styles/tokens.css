@@ -1,0 +1,121 @@
+:root {
+  /* Core CANE360 Emerald & Neutral Palette (preserved & refined from legacy build) */
+  --bg-app: #f6f8f5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f7f9f6;
+  --bg-muted: #f1f4f0;
+  --bg-hover: #f3f7f2;
+
+  --brand-primary: #246b45;
+  --brand-primary-hover: #1d5b3a;
+  --brand-deep: #184a30;
+  --brand-tint: #eaf3ec;
+  --brand-tint-strong: #dcebdd;
+  --brand-border: #cadbca;
+
+  --text-strong: #20342b;
+  --text-heading: #243b2d;
+  --text-body: #45564a;
+  --text-secondary: #68756b;
+  --text-muted: #8b968d;
+  --text-subtle: #9aa49c;
+
+  --border-light: #edf0eb;
+  --border-default: #e6ebe5;
+  --border-input: #dce4db;
+
+  /* Semantic Status Colors */
+  --green-bg: #e9f4eb;
+  --green-text: #2e7644;
+  --amber-bg: #fcf2e5;
+  --amber-text: #b3732c;
+  --red-bg: #faece9;
+  --red-text: #b54d42;
+  --blue-bg: #eaf1f8;
+  --blue-text: #356691;
+  --neutral-bg: #f0f2ef;
+  --neutral-text: #68736a;
+
+  /* Typography */
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 9px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+  --shadow-xs: 0 1px 2px rgba(31, 57, 43, 0.04);
+  --shadow-sm: 0 4px 14px rgba(29, 52, 36, 0.06);
+  --shadow-md: 0 12px 32px rgba(21, 36, 25, 0.14);
+  --shadow-lg: 0 22px 64px rgba(18, 35, 24, 0.22);
+
+  /* Layout Dimensions */
+  --sidebar-width: 268px;
+  --topbar-height: 62px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-app);
+  color: var(--text-strong);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2.5px solid #9cc7ab;
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #d9eddf;
+  color: #214d36;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  color: var(--text-heading);
+}
+
+p {
+  margin: 0;
+}

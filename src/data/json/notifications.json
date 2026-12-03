@@ -1,0 +1,42 @@
+[
+  {
+    "id": "NTF-0001",
+    "title": "3 Early Harvest Exception Requests Pending",
+    "message": "Original seniority ranks remain preserved; GM/DGM approval required before scheduling.",
+    "createdAt": "2026-12-02T09:15:00Z",
+    "unread": true,
+    "relatedEntityId": "HO-0092",
+    "targetPage": "field.early_harvest",
+    "isDemo": true
+  },
+  {
+    "id": "NTF-0002",
+    "title": "Weighbridge Bay-1 Calibration Verified",
+    "message": "Latest weighment slip WB-26-4488 recorded (14.3 t net).",
+    "createdAt": "2026-12-02T10:20:00Z",
+    "unread": true,
+    "relatedEntityId": "WB-0088",
+    "targetPage": "factory.weighbridge",
+    "isDemo": true
+  },
+  {
+    "id": "NTF-0003",
+    "title": "Pending Farmer Payment Statements Ready",
+    "message": "58 farmer statements awaiting disbursement sign-off.",
+    "createdAt": "2026-12-02T11:05:00Z",
+    "unread": true,
+    "relatedEntityId": "PAY-0019",
+    "targetPage": "accounts.statements",
+    "isDemo": true
+  },
+  {
+    "id": "NTF-0004",
+    "title": "4 Vehicles Currently Waiting at Gate / Weighbridge",
+    "message": "Check Gate Entries GT-0089 through GT-0096 for token clearance.",
+    "createdAt": "2026-12-02T11:30:00Z",
+    "unread": false,
+    "relatedEntityId": "GE-0093",
+    "targetPage": "factory.gate",
+    "isDemo": true
+  }
+]

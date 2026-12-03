@@ -1,0 +1,65 @@
+[
+  {
+    "id": "YD-2026-11-26",
+    "date": "2026-11-26",
+    "openingStockTons": 180,
+    "caneReceivedTons": 226.4,
+    "caneCrushedTons": 316.99,
+    "closingStockTons": 89.41,
+    "isDemo": true
+  },
+  {
+    "id": "YD-2026-11-27",
+    "date": "2026-11-27",
+    "openingStockTons": 89.41,
+    "caneReceivedTons": 221.7,
+    "caneCrushedTons": 242.67,
+    "closingStockTons": 68.44,
+    "isDemo": true
+  },
+  {
+    "id": "YD-2026-11-28",
+    "date": "2026-11-28",
+    "openingStockTons": 68.44,
+    "caneReceivedTons": 217,
+    "caneCrushedTons": 222.64,
+    "closingStockTons": 62.8,
+    "isDemo": true
+  },
+  {
+    "id": "YD-2026-11-29",
+    "date": "2026-11-29",
+    "openingStockTons": 62.8,
+    "caneReceivedTons": 221.8,
+    "caneCrushedTons": 221.99,
+    "closingStockTons": 62.61,
+    "isDemo": true
+  },
+  {
+    "id": "YD-2026-11-30",
+    "date": "2026-11-30",
+    "openingStockTons": 62.61,
+    "caneReceivedTons": 201.7,
+    "caneCrushedTons": 206.16,
+    "closingStockTons": 58.15,
+    "isDemo": true
+  },
+  {
+    "id": "YD-2026-12-01",
+    "date": "2026-12-01",
+    "openingStockTons": 58.15,
+    "caneReceivedTons": 214.9,
+    "caneCrushedTons": 212.98,
+    "closingStockTons": 60.07,
+    "isDemo": true
+  },
+  {
+    "id": "YD-2026-12-02",
+    "date": "2026-12-02",
+    "openingStockTons": 60.07,
+    "caneReceivedTons": 209.1,
+    "caneCrushedTons": 184.01,
+    "closingStockTons": 85.16,
+    "isDemo": true
+  }
+]

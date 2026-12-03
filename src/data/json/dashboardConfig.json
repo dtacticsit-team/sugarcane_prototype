@@ -1,0 +1,11 @@
+{
+  "id": "CFG-DASH-01",
+  "dailyTargetTons": 4600,
+  "weeklyTargetTons": 32200,
+  "monthlyTargetTons": 128800,
+  "defaultCaneRatePerTon": 3150,
+  "defaultCuttingRatePerTon": 450,
+  "seniorityRuleMode": "original_registration_first",
+  "referenceDate": "2026-12-02",
+  "isDemo": true
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "VIL-001",
+    "code": "PVP-001",
+    "name": "Pandavapura",
+    "divisionId": "DIV-01",
+    "hobli": "Kasaba",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-002",
+    "code": "PVP-002",
+    "name": "Hirode",
+    "divisionId": "DIV-01",
+    "hobli": "Kasaba",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-003",
+    "code": "PVP-003",
+    "name": "Harohalli",
+    "divisionId": "DIV-01",
+    "hobli": "Kasaba",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-004",
+    "code": "PVP-004",
+    "name": "Beerasettihalli",
+    "divisionId": "DIV-01",
+    "hobli": "Kasaba",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-005",
+    "code": "PVP-005",
+    "name": "Kannehalli",
+    "divisionId": "DIV-01",
+    "hobli": "Kasaba",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-006",
+    "code": "PVP-006",
+    "name": "Chinakurali",
+    "divisionId": "DIV-02",
+    "hobli": "Chinakurali",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-007",
+    "code": "PVP-007",
+    "name": "Ragimuddanahalli",
+    "divisionId": "DIV-02",
+    "hobli": "Chinakurali",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-008",
+    "code": "PVP-008",
+    "name": "Bevinakuppe",
+    "divisionId": "DIV-02",
+    "hobli": "Chinakurali",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-009",
+    "code": "PVP-009",
+    "name": "Chikkamaralli",
+    "divisionId": "DIV-02",
+    "hobli": "Chinakurali",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-010",
+    "code": "PVP-010",
+    "name": "Melukote",
+    "divisionId": "DIV-03",
+    "hobli": "Melukote",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-011",
+    "code": "PVP-011",
+    "name": "Jakkanahalli",
+    "divisionId": "DIV-03",
+    "hobli": "Melukote",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-012",
+    "code": "PVP-012",
+    "name": "Narayanapura",
+    "divisionId": "DIV-03",
+    "hobli": "Melukote",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-013",
+    "code": "PVP-013",
+    "name": "Thonnur",
+    "divisionId": "DIV-03",
+    "hobli": "Melukote",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-014",
+    "code": "PVP-014",
+    "name": "Kyathanahalli",
+    "divisionId": "DIV-04",
+    "hobli": "Kyathanahalli",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-015",
+    "code": "PVP-015",
+    "name": "Doddaboganahalli",
+    "divisionId": "DIV-04",
+    "hobli": "Kyathanahalli",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-016",
+    "code": "PVP-016",
+    "name": "Seethapura",
+    "divisionId": "DIV-04",
+    "hobli": "Kyathanahalli",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-017",
+    "code": "PVP-017",
+    "name": "Katteri",
+    "divisionId": "DIV-04",
+    "hobli": "Kyathanahalli",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  },
+  {
+    "id": "VIL-018",
+    "code": "PVP-018",
+    "name": "Aralakuppe",
+    "divisionId": "DIV-04",
+    "hobli": "Kyathanahalli",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "note": "Prototype sample subset (18 villages); ready for full 172-entry master replacement",
+    "isDemo": true
+  }
+]

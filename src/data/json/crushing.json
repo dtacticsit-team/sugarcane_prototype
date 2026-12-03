@@ -1,0 +1,156 @@
+[
+  {
+    "id": "CR-0001",
+    "date": "2026-11-26",
+    "shift": "Shift A (06:00–14:00)",
+    "crushedTons": 164.83,
+    "hoursRun": 7.5,
+    "sugarBagsProduced": 346,
+    "molassesTons": 6.92,
+    "bagasseTons": 47.8,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0002",
+    "date": "2026-11-26",
+    "shift": "Shift B (14:00–22:00)",
+    "crushedTons": 152.16,
+    "hoursRun": 7.4,
+    "sugarBagsProduced": 320,
+    "molassesTons": 6.39,
+    "bagasseTons": 44.13,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0003",
+    "date": "2026-11-27",
+    "shift": "Shift A (06:00–14:00)",
+    "crushedTons": 126.19,
+    "hoursRun": 7.5,
+    "sugarBagsProduced": 265,
+    "molassesTons": 5.3,
+    "bagasseTons": 36.6,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0004",
+    "date": "2026-11-27",
+    "shift": "Shift B (14:00–22:00)",
+    "crushedTons": 116.48,
+    "hoursRun": 7.4,
+    "sugarBagsProduced": 245,
+    "molassesTons": 4.89,
+    "bagasseTons": 33.78,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0005",
+    "date": "2026-11-28",
+    "shift": "Shift A (06:00–14:00)",
+    "crushedTons": 115.77,
+    "hoursRun": 7.5,
+    "sugarBagsProduced": 243,
+    "molassesTons": 4.86,
+    "bagasseTons": 33.57,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0006",
+    "date": "2026-11-28",
+    "shift": "Shift B (14:00–22:00)",
+    "crushedTons": 106.87,
+    "hoursRun": 7.4,
+    "sugarBagsProduced": 224,
+    "molassesTons": 4.49,
+    "bagasseTons": 30.99,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0007",
+    "date": "2026-11-29",
+    "shift": "Shift A (06:00–14:00)",
+    "crushedTons": 115.43,
+    "hoursRun": 7.5,
+    "sugarBagsProduced": 242,
+    "molassesTons": 4.85,
+    "bagasseTons": 33.47,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0008",
+    "date": "2026-11-29",
+    "shift": "Shift B (14:00–22:00)",
+    "crushedTons": 106.56,
+    "hoursRun": 7.4,
+    "sugarBagsProduced": 224,
+    "molassesTons": 4.48,
+    "bagasseTons": 30.9,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0009",
+    "date": "2026-11-30",
+    "shift": "Shift A (06:00–14:00)",
+    "crushedTons": 107.2,
+    "hoursRun": 7.5,
+    "sugarBagsProduced": 225,
+    "molassesTons": 4.5,
+    "bagasseTons": 31.09,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0010",
+    "date": "2026-11-30",
+    "shift": "Shift B (14:00–22:00)",
+    "crushedTons": 98.96,
+    "hoursRun": 7.4,
+    "sugarBagsProduced": 208,
+    "molassesTons": 4.16,
+    "bagasseTons": 28.7,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0011",
+    "date": "2026-12-01",
+    "shift": "Shift A (06:00–14:00)",
+    "crushedTons": 110.75,
+    "hoursRun": 7.5,
+    "sugarBagsProduced": 233,
+    "molassesTons": 4.65,
+    "bagasseTons": 32.12,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0012",
+    "date": "2026-12-01",
+    "shift": "Shift B (14:00–22:00)",
+    "crushedTons": 102.23,
+    "hoursRun": 7.4,
+    "sugarBagsProduced": 215,
+    "molassesTons": 4.29,
+    "bagasseTons": 29.65,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0013",
+    "date": "2026-12-02",
+    "shift": "Shift A (06:00–14:00)",
+    "crushedTons": 95.69,
+    "hoursRun": 7.5,
+    "sugarBagsProduced": 201,
+    "molassesTons": 4.02,
+    "bagasseTons": 27.75,
+    "isDemo": true
+  },
+  {
+    "id": "CR-0014",
+    "date": "2026-12-02",
+    "shift": "Shift B (14:00–22:00)",
+    "crushedTons": 88.32,
+    "hoursRun": 7.4,
+    "sugarBagsProduced": 185,
+    "molassesTons": 3.71,
+    "bagasseTons": 25.61,
+    "isDemo": true
+  }
+]

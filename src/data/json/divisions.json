@@ -1,0 +1,34 @@
+[
+  {
+    "id": "DIV-01",
+    "code": "PVP-C",
+    "name": "Pandavapura Central",
+    "inchargeUserId": "USR-004",
+    "hqVillage": "Pandavapura",
+    "isDemo": true
+  },
+  {
+    "id": "DIV-02",
+    "code": "CHK-W",
+    "name": "Chinakurali Circle",
+    "inchargeUserId": "USR-005",
+    "hqVillage": "Chinakurali",
+    "isDemo": true
+  },
+  {
+    "id": "DIV-03",
+    "code": "MLK-N",
+    "name": "Melukote Beat",
+    "inchargeUserId": "USR-006",
+    "hqVillage": "Melukote",
+    "isDemo": true
+  },
+  {
+    "id": "DIV-04",
+    "code": "KYT-E",
+    "name": "Kyathanahalli East",
+    "inchargeUserId": "USR-007",
+    "hqVillage": "Kyathanahalli",
+    "isDemo": true
+  }
+]
